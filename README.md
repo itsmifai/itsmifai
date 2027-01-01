@@ -2,20 +2,20 @@
 
 <!-- Animated Typing Header -->
 <a href="https://miftahsh.my.id">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=900&color=4A6B4F&center=true&vCenter=true&width=720&height=55&lines=PLAYER+1%3A+MIFTAHUL+AMRI;WEB+%26+AI+BUILDER+%F0%9F%91%BE;TURNING+IDEAS+INTO+PLAYABLE+WEB" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=4A6B4F&center=true&vCenter=true&width=640&height=52&lines=Hi%2C+I'm+Miftahul+Amri+%F0%9F%91%8B;Web+%26+AI+Builder+from+Surakarta;Building+useful+%26+playful+web+apps" alt="Typing SVG" />
 </a>
 
-<!-- Animated Pixel Art Duo (from myPortoWeb) -->
+<!-- Animated Pixel Art (proportional to miftahsh.my.id) -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/itsmifai/myPortoWeb/main/agent-pixel.webp" height="110" alt="Agent Pixel" />
-  <img src="https://raw.githubusercontent.com/itsmifai/myPortoWeb/main/miftah-pixel.webp" height="110" alt="Miftah Pixel" />
+  <img src="https://raw.githubusercontent.com/itsmifai/myPortoWeb/main/agent-pixel.webp" width="175" alt="AI agent mascots" />
+  <img src="https://raw.githubusercontent.com/itsmifai/myPortoWeb/main/miftah-pixel.webp" width="100" alt="Miftahul Amri pixel" />
 </p>
 
 <p align="center">
-  <sub><i>"Building helpful web apps, EdTech tools, and playful AI experiments — one pixel at a time."</i></sub>
+  <sub>Informatics Engineering Education student at UMS · Crafting EdTech, AI tools, and interactive web experiences.</sub>
 </p>
 
-<!-- Quick Links Badges -->
+<!-- Quick Links -->
 <p align="center">
   <a href="https://miftahsh.my.id">
     <img src="https://img.shields.io/badge/Portfolio-miftahsh.my.id-2E4A33?style=for-the-badge&logo=googlechrome&logoColor=F7F5EE" alt="Portfolio" />
@@ -35,22 +35,16 @@
 
 ---
 
-### 🕹️ Player Profile
+### ✨ About Me
 
-```yaml
-name: Miftahul Amri (@itsmifai)
-base: Surakarta, Indonesia 🇮🇩
-guild: Informatics Engineering Education @ UMS
-class: Full-Stack Web & AI Builder
-current_quest: Crafting EdTech platforms, AI tools & interactive 3D/web experiments
-achievements:
-  - 🥇 Gold Medal — WICE 2026 (International, SEGi University Malaysia)
-  - 🥈 Silver Medal — Indonesia Inventors Day (IID) 2026 (National, Jakarta)
-```
+- 🌱 Based in **Surakarta, Indonesia**, studying Informatics Engineering Education at **UMS**
+- 🛠️ Focused on **Full-Stack Web**, **EdTech platforms**, **AI integrations**, and **3D/interactive web experiments**
+- 🏆 **Gold Medal** — WICE 2026 *(International, SEGi University Malaysia)* & **Silver Medal** — Indonesia Inventors Day 2026 *(National, Jakarta)*
+- 🌐 Explore my work and story at **[miftahsh.my.id](https://miftahsh.my.id)**
 
 ---
 
-### 🎒 Inventory (Tech Stack)
+### 🧰 Tech Stack
 
 <div align="center">
   <a href="https://skillicons.dev">
@@ -60,20 +54,7 @@ achievements:
 
 ---
 
-### 🗺️ Featured Quests (Projects)
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| 🌱 **[Nalarasa](https://nalarasa.org/)** | Holistic EdTech & character-mentoring platform with timed quizzes, reflection journals & AI materials | `React` `Node.js` `MariaDB` |
-| 🏛️ **[Website IMM SIMUN](https://imm-simun.ums.ac.id/)** | Official student organization portal for publications, leadership directory & digital archives | `Next.js` `Supabase` `PostgreSQL` |
-| 🧭 **[Foundry Path](https://foundry-khaki-six.vercel.app)** | Interactive visual learning roadmap & skill-tree builder with AI curriculum assistant | `Next.js` `React Flow` `Supabase` |
-| 📅 **[VibeCal AI](https://vibecal-lac.vercel.app)** | Smart calendar built for Google Vibe Hackathon — turns messy notes into structured schedules | `Next.js` `Gemini AI` `Groq` |
-| 📊 **[LayakBisnis AI](https://www.layakbisnis.com/)** | SME financial feasibility calculator (BEP, ROI, Payback) + AI business advisor | `Next.js` `DeepSeek` `Midtrans` |
-| 🧩 **[Setara Platform](https://setara-deploy.vercel.app/)** | AI assistant for special education teachers to assess learning profiles & draft IEPs | `Next.js` `DeepSeek` `Supabase` |
-
----
-
-### 📈 Player Stats
+### 📊 GitHub Stats
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=itsmifai&show_icons=true&hide_border=true&bg_color=00000000&title_color=4A6B4F&icon_color=8C6D2E&text_color=7A827A&ring_color=4A6B4F" alt="GitHub Stats" />
@@ -86,7 +67,7 @@ achievements:
 
 ---
 
-### 🐍 Contribution Snake
+### 🐍 Contribution Activity
 
 <div align="center">
   <picture>
@@ -94,10 +75,4 @@ achievements:
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsmifai/itsmifai/output/github-contribution-grid-snake.svg" />
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/itsmifai/itsmifai/output/github-contribution-grid-snake.svg" />
   </picture>
-</div>
-
----
-
-<div align="center">
-  <sub>✨ Crafted with curiosity · Visit <a href="https://miftahsh.my.id">miftahsh.my.id</a> for the full experience ✨</sub>
 </div>
