@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Typing Header -->
-<a href="https://miftahsh.my.id">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=4A6B4F&center=true&vCenter=true&width=640&height=52&lines=Hi%2C+I'm+Miftahul+Amri+%F0%9F%91%8B;Web+%26+AI+Builder+from+Surakarta;Building+useful+%26+playful+web+apps" alt="Typing SVG" />
+<a href="https://itsmifai.my.id">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=4A6B4F&center=true&vCenter=true&width=640&height=52&lines=Hi%2C+I'm+Miftahul+Amri;Web+%26+AI+Builder+from+Surakarta;Building+useful+%26+playful+web+apps" alt="Typing SVG" />
 </a>
 
-<!-- Animated Pixel Art (proportional to miftahsh.my.id) -->
+<!-- Animated Pixel Art (proportional to portfolio) -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/itsmifai/myPortoWeb/main/agent-pixel.webp" width="175" alt="AI agent mascots" />
   <img src="https://raw.githubusercontent.com/itsmifai/myPortoWeb/main/miftah-pixel.webp" width="100" alt="Miftahul Amri pixel" />
@@ -17,8 +17,8 @@
 
 <!-- Quick Links -->
 <p align="center">
-  <a href="https://miftahsh.my.id">
-    <img src="https://img.shields.io/badge/Portfolio-miftahsh.my.id-2E4A33?style=for-the-badge&logo=googlechrome&logoColor=F7F5EE" alt="Portfolio" />
+  <a href="https://itsmifai.my.id">
+    <img src="https://img.shields.io/badge/Portfolio-itsmifai.my.id-2E4A33?style=for-the-badge&logo=googlechrome&logoColor=F7F5EE" alt="Portfolio" />
   </a>
   <a href="https://instagram.com/itsmifai">
     <img src="https://img.shields.io/badge/Instagram-@itsmifai-4A6B4F?style=for-the-badge&logo=instagram&logoColor=F7F5EE" alt="Instagram" />
@@ -35,16 +35,16 @@
 
 ---
 
-### ✨ About Me
+### About
 
-- 🌱 Based in **Surakarta, Indonesia**, studying Informatics Engineering Education at **UMS**
-- 🛠️ Focused on **Full-Stack Web**, **EdTech platforms**, **AI integrations**, and **3D/interactive web experiments**
-- 🏆 **Gold Medal** — WICE 2026 *(International, SEGi University Malaysia)* & **Silver Medal** — Indonesia Inventors Day 2026 *(National, Jakarta)*
-- 🌐 Explore my work and story at **[miftahsh.my.id](https://miftahsh.my.id)**
+Based in **Surakarta, Indonesia**, currently studying Informatics Engineering Education at **Universitas Muhammadiyah Surakarta (UMS)**. I build full-stack web apps, EdTech platforms, AI-assisted tools, and small interactive experiments on the web.
+
+- **Recent highlights:** Gold Medal at **WICE 2026** *(SEGi University, Malaysia)* & Silver Medal at **Indonesia Inventors Day (IID) 2026** *(SMESCO, Jakarta)*.
+- **Portfolio:** [itsmifai.my.id](https://itsmifai.my.id)
 
 ---
 
-### 🧰 Tech Stack
+### Tech Stack
 
 <div align="center">
   <a href="https://skillicons.dev">
@@ -54,7 +54,7 @@
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=itsmifai&show_icons=true&hide_border=true&bg_color=00000000&title_color=4A6B4F&icon_color=8C6D2E&text_color=7A827A&ring_color=4A6B4F" alt="GitHub Stats" />
@@ -67,7 +67,7 @@
 
 ---
 
-### 🐍 Contribution Activity
+### Contribution Activity
 
 <div align="center">
   <picture>
