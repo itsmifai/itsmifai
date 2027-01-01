@@ -57,8 +57,8 @@ Based in **Surakarta, Indonesia**, currently studying Informatics Engineering Ed
 ### GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=itsmifai&show_icons=true&hide_border=true&bg_color=00000000&title_color=4A6B4F&icon_color=8C6D2E&text_color=7A827A&ring_color=4A6B4F" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsmifai&layout=compact&hide_border=true&bg_color=00000000&title_color=4A6B4F&text_color=7A827A" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=itsmifai&show_icons=true&hide_border=true&bg_color=00000000&title_color=4A6B4F&icon_color=8C6D2E&text_color=7A827A&ring_color=4A6B4F" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=itsmifai&layout=compact&hide_border=true&bg_color=00000000&title_color=4A6B4F&text_color=7A827A" alt="Top Languages" />
 </div>
 
 <div align="center">
